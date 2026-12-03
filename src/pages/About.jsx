@@ -1,4 +1,8 @@
+import { useTranslation } from 'react-i18next';
+
 export default function About() {
+  const { t } = useTranslation(['general', 'projects', 'gallery']);
+
   return(
     <div id="about_wrapper">
       <div className="aboutContainer">
@@ -10,26 +14,26 @@ export default function About() {
           <li>
             <div className="educationBlock">
               <p className="educationHead">
-                <span className="numbers">2022 - 2024</span> NYU Tisch
+                <span className="numbers">2022 - 2024</span> {t('general:nyu')}
               </p>
               <p className="educationSubHead">
-                Interactive Telecommunication MPS
+              {t('general:itp')}
               </p>
             </div>
           </li>
           <li>
             <div className="educationBlock">
               <p className="educationHead">
-                <span className="numbers">2018 - 2021</span> UNC-CH
+                <span className="numbers">2018 - 2021</span> {t('general:unc')}
               </p>
               <p className="educationSubHead">
-                Psychology BS
+              {t('general:psyc')}
               </p>
               <p className="educationSubHead">
-                Philosophy BA
+              {t('general:phil')}
               </p>
               <p className="educationSubHead">
-                Linguistics Minor
+              {t('general:ling')}
               </p>
             </div>
           </li>
@@ -39,7 +43,7 @@ export default function About() {
   
       <div id="skillsContainer">
         <div className="skillsBlock">
-          <span className="tagHead">coding</span>
+          <span className="tagHead">{t('general:coding')}</span>
           <br />
           <span className="tag">html</span>
           <span className="tag">css</span>
@@ -65,7 +69,7 @@ export default function About() {
           <span className="tag">r</span>
         </div>
         <div className="skillsBlock">
-          <span className="tagHead">softwares</span>
+          <span className="tagHead">{t('general:softwares')}</span>
           <br />
           <span className="tag">fusion 360</span>
           <span className="tag">blender</span>
@@ -90,7 +94,7 @@ export default function About() {
       <div className='divider'></div>
       <div className='introBlock introCode'>
       <p className='codeText'>
-        Designed in Figma and developed by me using Visual Studio Code. Built with React Three Fiber, animated with Framer Motion and Greensock Animation Platform. Routed with React Router and deployed via GitHub Pages. Typography includes the Roboto and Roboto Mono typefaces.
+        {t('general:codedIn')}
         </p>
       </div>
     </div>

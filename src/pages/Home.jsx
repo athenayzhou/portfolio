@@ -1,7 +1,11 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState, Fragment } from 'react';
+import { useTranslation } from 'react-i18next';
+
+import { RenderBold } from '../components/renderHTML';
 
 export default function Home() {
-  const [isVisible, setIsVisible] = useState(true)
+  const [isVisible, setIsVisible] = useState(true);
+  const { t } = useTranslation(['general', 'projects', 'gallery']);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -21,26 +25,24 @@ export default function Home() {
       <div className="introBlock intro1">
       <p className="introText">
         <br />
-        A scholar to the core, my boundless curiosity for understanding the intricacies of <b>human behavior</b>{' '}
-        has been constant throughout all stages of my life.
+        <RenderBold text={(t('general:homeScholar'))} />
         <br />
         </p>
       </div>
       <div className="introBlock intro2">
       <p className="introText">
       <br />
-        Currently, it has led me to become a creative technologist that uses digital interactivity to explore
-        <b> motivation and decision making</b>. 
+        <RenderBold text={(t('general:homeCreative'))} />
         <br />
         <br />
-        My latest projects have been centered on <b>communication of beliefs</b>.
+        <RenderBold text={(t('general:homeProjects'))} />
       </p>
       </div>
 
       <div className="introBlock introHobby">
       <p className="hobbyText">
         <br />
-        You can also find me exploring various art forms (currently, wheel throwing), indulging my pup with back scratches, or connecting with my siblings virtually over game nights. 
+        <RenderBold text={(t('general:homeHobbies'))} />
         <br />
         </p>
       </div>

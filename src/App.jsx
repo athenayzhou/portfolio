@@ -10,9 +10,9 @@ import { ProjectProvider } from './context/ProjectContext';
 import { GalleryProvider } from './context/GalleryContext';
 
 import NavBar from './pages/NavBar';
-import Home from './Pages/Home';
+import Home from './pages/Home';
 import Project from './pages/Project';
-import About from './Pages/About';
+import About from './pages/About';
 import CaseStudy from './pages/CaseStudy';
 import Gallery from './pages/Gallery';
 
