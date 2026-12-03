@@ -29,7 +29,7 @@ export default function Project() {
       <div className="projectImageContainer">
           <img className="projectImage" src={activeProjectDetails.cover} alt="Image of Project"/>
         <button className="goButton" onClick={handleClick}>
-        <ReactSVG style={{height:'100%', width:'100%'}} src={'./icon/arrow.svg'} />
+        <ReactSVG style={{height:'100%', width:'100%'}} src={'/icon/arrow.svg'} />
         </button>
       </div>
       <div className="projectDescriptionContainer">

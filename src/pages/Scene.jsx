@@ -115,7 +115,7 @@ export default function Scene(){
           )
         })}
 
-          <Model path={'./assets/window.gltf'} />
+          <Model path={'/assets/window.gltf'} />
         </Suspense>
 
       </Canvas>

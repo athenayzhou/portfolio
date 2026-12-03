@@ -112,7 +112,7 @@ export default function CaseStudy({pageVariants, pageTransition}){
         </div>
 
         <button className="backButton"  onClick={handleClick}>
-        <ReactSVG style={{height:'100%', width:'100%'}} src={'./icon/arrow.svg'} />
+        <ReactSVG style={{height:'100%', width:'100%'}} src={'/icon/arrow.svg'} />
          </button>
 
          <div className="caseDescriptionContainer">

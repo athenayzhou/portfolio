@@ -7,7 +7,7 @@ export default function About() {
     <div id="about_wrapper">
       <div className="aboutContainer">
       <div className="imageContainer">
-      <img src="./personal/athena.jpg" alt="image of athena zhou" />
+      <img src="/personal/athena.jpg" alt="image of athena zhou" />
         </div>
       <div id="educationContainer">
         <ul style={{ listStyleType: 'circle' }}>

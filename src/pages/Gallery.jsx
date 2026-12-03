@@ -42,7 +42,7 @@ export default function Gallery(){
         
 
     <div className='galleryImageContainer' style={{marginLeft:'5vw', marginTop:'4vh'}}>
-    <img src="./personal/tobi.jpeg" alt="image of my dog, Tobi"/>
+    <img src="/personal/tobi.jpeg" alt="image of my dog, Tobi"/>
     <p style={{position:'absolute', top:'46vh', left:'8vw'}}>{t('pet')}</p>
     </div>
 
@@ -72,7 +72,7 @@ export default function Gallery(){
     </div>
 
     <div className='galleryImageContainer' style={{marginLeft: '2vw', marginTop:'4vh'}}>
-    <img src="./personal/bento.jpeg" alt="image of bento I made"/>
+    <img src="/personal/bento.jpeg" alt="image of bento I made"/>
     <p style={{position:'absolute', top:'50vh', left:'auto', right:'9vw'}}>{t('cook')}</p>
       </div>
 
@@ -101,7 +101,7 @@ export default function Gallery(){
     )}
     
     <button className="galleryButton" onClick={handleClick}>
-    <ReactSVG style={{height:'100%', width:'100%'}} src={'./icon/arrow.svg'} />
+    <ReactSVG style={{height:'100%', width:'100%'}} src={'/icon/arrow.svg'} />
     </button>
 
 

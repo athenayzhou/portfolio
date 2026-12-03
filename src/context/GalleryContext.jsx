@@ -16,7 +16,7 @@ const gallery = [
     tags: ['p5.js', 'visual', 'flocking behavior', 'game of life', 'genetic algorithms', 'github', 'try it'],
     link: ['https://github.com/az2679/population-flocking', 'https://az2679.github.io/population-flocking/'],
     media: [{type: 'video', src:'/gallery/populationFlocking.mp4'}],
-    icon: ['./icon/sparkle.svg'],
+    icon: ['/icon/sparkle.svg'],
     description: 'galleryProject:populationFlocking:description',
   },
   {
@@ -28,7 +28,7 @@ const gallery = [
       {type: 'video', src:'/gallery/movingGradient_1.mov'},
       {type: 'video', src:'/gallery/movingGradient_2.mov'},
     ],
-    icon: ['./icon/overlap.svg'],
+    icon: ['/icon/overlap.svg'],
     description: 'galleryProject:movingGradient:description',
   },
   {
@@ -41,7 +41,7 @@ const gallery = [
       {type: 'image', src:'/gallery/stainedGlass_2.png'},
       {type: 'image', src:'/gallery/stainedGlass_3.png'},
     ],
-    icon: ['./icon/sun.svg'],
+    icon: ['/icon/sun.svg'],
     description: 'galleryProject:stainedGlass:description',
   },
   {
@@ -50,7 +50,7 @@ const gallery = [
     tags: ['glsl', 'shaders', 'webcam', 'camera filter', 'graphics', 'interactive', 'try it'],
     link: ['https://editor.p5js.org/athena.zhou/full/U1aA1yWqd'],
     media: [{type: 'image', src:'/gallery/grayscaleFilter.png'}],
-    icon: ['./icon/filter.svg'],
+    icon: ['/icon/filter.svg'],
     description: 'galleryProject:grayscaleFilter:description',
   },
   {
@@ -59,7 +59,7 @@ const gallery = [
     tags: ['r3f', 'gsap', 'journalism', 'github'],
     link: ['https://github.com/az2679/NYPDBot'],
     media: [{type: 'video', src:'/gallery/nypdBot.mov'}],
-    icon: ['./icon/robot.svg'],
+    icon: ['/icon/robot.svg'],
     description: 'galleryProject:nypdBot:description',
   },
   {
@@ -68,7 +68,7 @@ const gallery = [
     tags: ['ui/ix', 'figma', 'mobile app', 'food storage', 'case study'],
     link: ['https://athenazhou.notion.site/InFridge-Case-Study-e1052daae37c4cd094a86a92502424ee?pvs=4'],
     media: [{type: 'video', src:'/gallery/inFridge.mov'}],
-    icon: ['./icon/fridge.svg'],
+    icon: ['/icon/fridge.svg'],
     description: 'galleryProject:inFridge:description',
   },
   {
@@ -81,7 +81,7 @@ const gallery = [
       {type: 'image', src:'/gallery/fishLantern_2.png'},
       {type: 'image', src:'/gallery/fishLantern_3.png'},
     ],
-    icon: ['./icon/fish.svg'],
+    icon: ['/icon/fish.svg'],
     description: 'galleryProject:fishLanterns:description',
   },
 
@@ -91,7 +91,7 @@ const gallery = [
     tags: ['glsl', 'shaders', 'gpu computing', 'visual','interactive', 'flocking behavior', 'point cloud', 'try it'],
     link: ['https://gfgsvs.csb.app'],
     media: [{type: 'video', src:'/gallery/flockingParticles.mov'}],
-    icon: ['./icon/particle.svg'],
+    icon: ['/icon/particle.svg'],
     description: 'galleryProject:flockingParticles:description',
   },
   {
@@ -104,7 +104,7 @@ const gallery = [
       {type: 'image', src:'/gallery/ethicsExpress_2.png'},
       {type: 'image', src:'/gallery/ethicsExpress_3.png'}
     ],
-    icon: ['./icon/cable-car.svg'],
+    icon: ['/icon/cable-car.svg'],
     description:'galleryProject:ethicsExpress:description',
   },
 ];

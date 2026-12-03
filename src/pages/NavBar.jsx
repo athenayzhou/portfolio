@@ -66,10 +66,10 @@ export default function NavBar() {
       <div id="navContactContainer">
         <div className="navItem navItemContact">NYC,</div>
         <a className="navIcon" href={'mailto:athenayzhou@gmail.com'} >
-          <ReactSVG style={{height:'100%', width:'100%'}} src={'./icon/email.svg'} />
+          <ReactSVG style={{height:'100%', width:'100%'}} src={'/icon/email.svg'} />
         </a>
         <a className="navIcon" href={'https://www.linkedin.com/in/athenayzhou'} dis target="_blank" rel="noopener noreferrer">
-          <ReactSVG style={{height:'100%', width:'100%'}} src={'./icon/linkedin.svg'} />
+          <ReactSVG style={{height:'100%', width:'100%'}} src={'/icon/linkedin.svg'} />
         </a>
         <LanguageToggle />
       </div>
